@@ -12,8 +12,9 @@ This program is intended for people who install or update Plex Media Server, but
 
 ---
 
-**Windows.**  
-Download the ClaimPMS4Win.exe file if your Plex Media Server is running on a Windows based machine.
+## Windows.
+This program is intended for users of Plex Media Server who have installed Plex Media Server on a Windows based machine.  
+Download and extract the ClaimPMS4Win.exe file from the .zip archive and run it on your Plex Media Server Windows machine.
 
 ---
 
