@@ -1,3 +1,5 @@
+# Errors and Troubleshooting
+
 ## General Networking
 
 If your network is unable to properly communicate with the WWW then you cannot expect PMS to function correctly. There are many facets to networking and having a working connection on one device is NOT an indicator of a fully working network connection.
