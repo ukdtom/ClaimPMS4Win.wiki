@@ -12,11 +12,14 @@ You should be greeted with a window as shown below.
 
 To use the program type in the following details:
 
-1. **Email (or Username):** - _enter your Plex account login name or your Plex account email address here_.
-2. **Plex TV Password:** - _enter your Plex account password here_.
-3. **2FA code (Optional):** - _enter your Plex account 2FA code here_.
+* **Email (or Username):**
+   * enter your Plex account login name or your Plex account email address here.
+* **Plex TV Password:**
+   * enter your Plex account password here.
+* **2FA code (Optional):**
+   * enter your Plex account 2FA code here.
 
-After entering the required details above, click on the Claim (Re-claim) button.
+After entering the required details above, click on the Claim/Re-claim button.
 
 ---
 
