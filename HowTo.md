@@ -1,8 +1,8 @@
-Download the ClaimPMS4Win_vXXX.zip file to your Windows machine from [Latest Releases](https://github.com/ukdtom/ClaimPMS4Win/releases/latest).
+Download the ClaimPMS4Win.zip file to your Windows machine from [Latest Releases](https://github.com/ukdtom/ClaimPMS4Win/releases/latest).
 
 ---
 
-After downloading the ClaimPMS4Win_vXXX.zip file for Windows, extract the contents of the .zip file to a location on your system. Locate and then double click on ClaimPMS4Win.exe to open the program.
+After downloading the ClaimPMS4Win.zip file for Windows, extract the contents of the .zip file to a location on your system. Locate and then double click on ClaimPMS4Win.exe to open the program.
 
 You should be greeted with a window as shown below.
 
