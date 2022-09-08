@@ -8,12 +8,11 @@
 
 ***
 
-This program is intended for people who install or update Plex Media Server, but are unable to claim it, or who are met with a message that states: "Looking for servers..."
+This program is intended for people who install or update Plex Media Server on a Windows based machine, but are unable to claim it, or who are met with a message that states: "Looking for servers..."
 
 ---
 
 ## Windows.
-This program is intended for users of Plex Media Server who have installed Plex Media Server on a Windows based machine.  
 Download and extract the ClaimPMS4Win.exe file from the .zip archive and run it on your Plex Media Server Windows machine.
 
 ---
