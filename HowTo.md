@@ -8,7 +8,7 @@ After downloading the ClaimPMS4Win.zip file for Windows, extract the contents of
 
 You should be greeted with a window as shown below.
 
-![](https://github.com/ukdtom/ClaimPMS4Win/blob/main/Wiki/ClaimPMS4Win.png)
+![](https://github.com/ukdtom/ClaimPMS4Win/blob/main/Wiki/ClaimPMS4Win-02.png)
 
 To use the program type in the following details:
 
