@@ -27,6 +27,6 @@ After entering the required details above, click on the Claim/Re-claim button.
 
 **Note:** _If your Plex Media Server is on a remote machine, you should upload the ClaimPMS4Win file to the remote machine and run the ClaimPMS4Win file directly on the remote machine._
 
-**Note:** _If you have PMS already installed, then the correct .NET runtime should already be installed, but if you are prompted, then you may need to download the 4.5 .NET runtime and install it on your Windows server machine._
+**Note:** _If you have PMS already installed, then the correct .NET runtime should already be installed, but if you are prompted, then you may need to download the 5.7.1 .NET runtime and install it on your Windows server machine._
 
 **Note:** _If you receive any error messages, then please see the [Errors and Troubleshooting](https://github.com/ukdtom/ClaimPMS4Win/wiki/Errors-and-Troubleshooting) page._
