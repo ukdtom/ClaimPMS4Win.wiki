@@ -1,4 +1,4 @@
-# ClaimPMS4Win Help Wiki
+## ClaimPMS4Win Help Wiki
 
 * [[Home|Home]]
 * [[How To|HowTo]]
