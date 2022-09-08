@@ -1,4 +1,4 @@
-# ClaimPMS4Win How To
+# ClaimPMS4Win - How To
 
 Download the ClaimPMS4Win.zip file to your Windows machine from [Latest Releases](https://github.com/ukdtom/ClaimPMS4Win/releases/latest).
 
