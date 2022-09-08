@@ -12,4 +12,4 @@ And remember, the authors of **ClaimIt** and **Plex**, are **NOT** responsible f
 
 ## Additional Error Messages
 
-If you receive an error message that is not listed here, then please visit [ClaimIt Issues](https://github.com/ukdtom/ClaimIt/issues) and submit an issue, thanks.
+If you receive an error message that is not listed here, then please visit [ClaimPMS4Win Issues](https://github.com/ukdtom/ClaimPMS4Win/issues) and submit an issue, thanks.
