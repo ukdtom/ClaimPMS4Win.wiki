@@ -1,14 +1,12 @@
 Download the ClaimPMS4Win_vXXX.zip file to your Windows machine from [Latest Releases](https://github.com/ukdtom/ClaimPMS4Win/releases/latest).
 
-Please read the whole page before you begin, including the notes at the bottom of the page, thanks.
-
 ---
 
-After downloading the ClaimIt.exe file for Windows, locate the file on your system and then double click on it to open the program.
+After downloading the ClaimPMS4Win_vXXX.zip file for Windows, extract the contents of the .zip file to a location on your system. Locate and then double click on ClaimPMS4Win.exe to open the program.
 
 You should be greeted with a window as shown below.
 
-![](https://github.com/ukdtom/ClaimIt/blob/master/Wiki/Windows/Claimit.exe.png)
+![](https://github.com/ukdtom/ClaimPMS4Win/blob/main/Wiki/ClaimPMS4Win.png)
 
 To use the program type in the following details:
 
