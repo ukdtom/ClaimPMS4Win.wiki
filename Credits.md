@@ -1,6 +1,6 @@
 # ClaimPMS4Win - Credits
 
-The claimPMS4Win .exe were written/programmed by:
+The claimPMS4Win .exe was written/programmed by:
 
 * dane22, a Plex community member
 * Mark Walker/ZiGGiMoN, a Plex hobbyist
