@@ -23,7 +23,7 @@ After entering the required details above, click on the Claim/Re-claim button.
 
 ---
 
-**Note:** If your Plex Media Server is on a remote machine, you should upload the file to the remote machine and run the file directly on the remote machine.
+**Note:** If your Plex Media Server is on a remote machine, you should upload the ClaimPMS4Win file to the remote machine and run the ClaimPMS4Win file directly on the remote machine.
 
 **Note:** If you have PMS already installed, then the correct .NET runtime should already be installed, but if you are prompted, then you may need to download the 4.5 .NET runtime and install it on your Windows server machine.
 
