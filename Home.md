@@ -12,10 +12,10 @@ This program is intended for people who install or update Plex Media Server on a
 
 ## Windows.
 Download and extract the ClaimPMS4Win.exe file from the .zip archive and run it on your Windows Plex Media Server machine.  
-See The **[[How To|HowTo]]** page for more details.
+See The [[How To|HowTo]] page for more details.
 
 ---
 
-**The [Latest Releases](https://github.com/ukdtom/ClaimPMS4Win/releases/latest) may be found here.**
+The [Latest Releases](https://github.com/ukdtom/ClaimPMS4Win/releases/latest) may be found here.
 
 ---
