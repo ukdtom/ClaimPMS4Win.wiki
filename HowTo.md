@@ -1,4 +1,4 @@
-# ClaimPMS4Win - How To
+# ![](https://github.com/ukdtom/ClaimPMS4Win/blob/main/Wiki/Windows-icon.png) ClaimPMS4Win - How To
 
 Download the ClaimPMS4Win.zip file to your Windows machine from [Latest Releases](https://github.com/ukdtom/ClaimPMS4Win/releases/latest).
 
