@@ -1,4 +1,4 @@
-# ClaimPMS4Win - Errors and Troubleshooting
+# ![](https://github.com/ukdtom/ClaimPMS4Win/blob/main/Wiki/Windows-icon.png) ClaimPMS4Win - Errors and Troubleshooting
 
 ## General Networking
 
