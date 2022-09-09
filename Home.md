@@ -11,7 +11,7 @@
 This program is intended for people who install or update Plex Media Server on a Windows based machine, but are unable to claim their Plex Media Server, or who are met with a message that states: "Looking for servers..."
 
 ## Windows
-Download and extract the contents of the ClaimPMS4Win.zip file to your Windows Plex Media Server machine and run the ClaimPMS4Win.exe file on your Windows Plex Media Server machine.
+Download and extract the contents of the ClaimPMS4Win.zip file to your Windows Plex Media Server machine and then locate and run the ClaimPMS4Win.exe file on your Windows Plex Media Server machine.
   
 See The [[How To|HowTo]] page for more details.
 
