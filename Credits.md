@@ -1,4 +1,4 @@
-# ![](https://github.com/ukdtom/ClaimPMS4Win/blob/main/Wiki/Windows-icon.png) ClaimPMS4Win - Credits
+# ![](https://github.com/ukdtom/ClaimPMS4Win/blob/main/Wiki/Windows-icon-01.png) ClaimPMS4Win - Credits
 
 The claimPMS4Win .exe was written/programmed by:
 
