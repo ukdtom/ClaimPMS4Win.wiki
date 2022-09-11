@@ -17,6 +17,6 @@ See The [[How To|HowTo]] page for more details.
 
 ---
 
-The [Latest Releases](https://github.com/ukdtom/ClaimPMS4Win/releases/latest) may be found here.
+The Latest Releases may be found [Here](https://github.com/ukdtom/ClaimPMS4Win/releases/latest).
 
 ---
