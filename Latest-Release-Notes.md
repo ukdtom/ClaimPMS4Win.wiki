@@ -2,4 +2,4 @@
 
 Any changes, notes or errata will be displayed here.
 
-[Latest Releases](https://github.com/ukdtom/ClaimPMS4Win/releases/latest)
+[Latest Release Notes](https://github.com/ukdtom/ClaimPMS4Win/releases/latest)
