@@ -1,4 +1,4 @@
-# ![](https://github.com/ukdtom/ClaimPMS4Win/blob/main/Wiki/Windows-icon-01.png) Welcome to the ClaimPMS4Win Help Wiki!
+# Welcome to the ClaimPMS4Win Help Wiki!
 [![GitHub issues](https://img.shields.io/github/issues/ukdtom/ClaimPMS4Win.svg?style=flat)](https://github.com/ukdtom/ClaimPMS4Win/issues)
 [![Release](https://img.shields.io/github/release/ukdtom/ClaimPMS4Win.svg?style=flat)](https://github.com/ukdtom/ClaimPMS4Win/releases/latest)
 [![Download latest release](https://img.shields.io/github/downloads/ukdtom/ClaimPMS4Win/latest/total.svg)](https://github.com/ukdtom/ClaimPMS4Win/releases/latest)
